@@ -72,3 +72,22 @@ https://github.com/Noetfield-Systems/sourcea-boot
 ## License
 
 MIT · [SourceA](https://sourcea.com) · hello@sourcea.app
+
+
+---
+
+## From the same team
+
+`sourcea-boot` is the free, open-source check. It is built and maintained by
+[Noetfield Systems Inc.](https://noetfield.com), who also run [SourceA](https://sourcea.app).
+
+If the problem you are actually trying to solve is *where is my operation losing time and money*
+rather than *did this agent run safely*, these may be more useful than a CLI:
+
+- **[Leak calculator](https://sourcea.app/calculator)** — free. Four numbers, and you get the annual dollar cost of one manual process. Embeddable on your own site.
+- **[Operations audit checklist](https://sourcea.app/ops-audit-checklist)** — free. The complete twelve-step method, nothing held back.
+- **[Ops Leak Finder](https://sourcea.app/toolkit)** — $29. The same method as a spreadsheet, with the rules already applied.
+- **[Ops Health Audit](https://sourcea.app/audit)** — $750, delivered in five business days. Refunded in full if the leaks we find total less than the audit cost.
+     
+      - No affiliate links and no vendor money anywhere on that site. "Do nothing" is a normal conclusion.
+      - 
