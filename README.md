@@ -90,4 +90,7 @@ rather than *did this agent run safely*, these may be more useful than a CLI:
 - **[Ops Health Audit](https://sourcea.app/audit)** — $750, delivered in five business days. Refunded in full if the leaks we find total less than the audit cost.
      
       - No affiliate links and no vendor money anywhere on that site. "Do nothing" is a normal conclusion.
-      - 
+      -
+
+## Ecosystem Atlas navigation
+This bootstrap/conformance CLI is indexed in the private [Noetfield ECOSYSTEM-ATLAS](https://github.com/Noetfield-Systems/ECOSYSTEM-ATLAS) as a supporting tool, not a runtime, scheduler or CRM.
